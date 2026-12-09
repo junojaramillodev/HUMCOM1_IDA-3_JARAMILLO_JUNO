@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | COSMOS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-rocket">
+  <a class="skip" href="#content">Skip to main content</a>
+  <header>
+    <div class="bar">
+      <a class="logo" href="../index.html">COS<span>MOS</span></a>
+      <nav class="nav" id="mainNav" aria-label="Main">
+        <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="solar-system.html">Solar System</a></li>
+        <li><a href="planets.html">Planets</a></li>
+        <li><a href="space-missions.html">Space Missions</a></li>
+        <li><a href="galaxies.html">Galaxies</a></li>
+        <li><a href="discoveries.html">Discoveries</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" aria-current="page">Help &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section aria-labelledby="h-contact">
+      <h1 id="h-contact" tabindex="-1">Contact</h1>
+      <p class="lead">Ask a space question. You can also email <a href="mailto:20246417@s.ubaguio.edu">20246417@s.ubaguio.edu</a>.</p>
+      <form class="login-card" action="mailto:20246417@s.ubaguio.edu" method="post" enctype="text/plain">
+        <label for="fullname">Full name</label>
+        <input id="fullname" name="Full name" type="text" autocomplete="name" minlength="2" required aria-describedby="h1">
+        <small id="h1" class="hint-text">Enter at least 2 characters.</small>
+        <label for="cemail">Email address</label>
+        <input id="cemail" name="Email" type="email" autocomplete="email" required aria-describedby="h2">
+        <small id="h2" class="hint-text">Use a format like name@example.com.</small>
+        <label for="topic">Topic</label>
+        <select id="topic" name="Topic" required><option value="">Choose a topic</option><option>Solar System</option><option>Planets</option><option>Space missions</option><option>Galaxies</option><option>Discoveries</option></select>
+        <fieldset><legend>Your level</legend>
+          <label><input type="radio" name="Level" value="Beginner" required> Beginner</label>
+          <label><input type="radio" name="Level" value="Some knowledge"> I know a little</label>
+        </fieldset>
+        <label for="message">Message</label>
+        <textarea id="message" name="Message" rows="5" minlength="10" required aria-describedby="h3"></textarea>
+        <small id="h3" class="hint-text">Write at least 10 characters.</small>
+        <button type="submit">Send my question</button>
+        <p class="login-note">All fields are required. Send opens your email app; this site stores nothing.</p>
+      </form>
+<aside class="side" aria-label="Contact help">
+  <div class="card"><h2>Email us</h2><p>Prefer your own email app? Write to <a href="mailto:20246417@s.ubaguio.edu">20246417@s.ubaguio.edu</a>.</p></div>
+  <div class="faq">
+    <h2 id="help">Help and FAQ</h2>
+    <details><summary>How do I send a question?</summary><p>Fill in your name, email and message, then press Send. Your email app opens with the message ready to send.</p></details>
+    <details><summary>What can I ask about?</summary><p>Anything about the Solar System, planets, space missions, galaxies or discoveries.</p></details>
+    <details><summary>Where do the photos come from?</summary><p>They come from NASA, ESA and EHT sources on Wikimedia Commons. The About Us page has the details.</p></details>
+    <details><summary>Where do the facts come from?</summary><p>They are based on NASA.</p></details>
+  </div>
+</aside>
+      <nav class="pager" aria-label="Page navigation"><a href="about.html">Back</a><span></span></nav>
+    </section>
+  </main>
+  <footer>
+    <p>COSMOS – Beyond the Universe</p>
+    <p>Facts based on <a href="https://science.nasa.gov/solar-system/" target="_blank" rel="noopener">NASA<span class="sr-only"> (opens in a new tab)</span></a>. HUMCOM1 project, University of Baguio.</p>
+  </footer>
+</body>
+</html>

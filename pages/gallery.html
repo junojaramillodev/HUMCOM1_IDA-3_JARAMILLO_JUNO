@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | COSMOS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-spiral">
+  <a class="skip" href="#content">Skip to main content</a>
+  <header>
+    <div class="bar">
+      <a class="logo" href="../index.html">COS<span>MOS</span></a>
+      <nav class="nav" id="mainNav" aria-label="Main">
+        <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="solar-system.html">Solar System</a></li>
+        <li><a href="planets.html">Planets</a></li>
+        <li><a href="space-missions.html">Space Missions</a></li>
+        <li><a href="galaxies.html">Galaxies</a></li>
+        <li><a href="discoveries.html">Discoveries</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Help &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section aria-labelledby="h-gallery">
+      <h1 id="h-gallery" tabindex="-1">Gallery</h1>
+      <p class="lead">Pictures from every topic. Select a picture to see details and a link to its page.</p>
+      <div class="gallery">
+        <figure><button class="zoom" type="button" popovertarget="pic-sun" aria-label="Open details about this picture: The Sun and the planets"><img src="../images/sunandeight.jpg" alt="The Sun and the eight planets" loading="lazy" decoding="async"></button><figcaption>Solar System</figcaption></figure>
+        <figure><button class="zoom" type="button" popovertarget="pic-trappist" aria-label="Open details about this picture: TRAPPIST-1 and our Solar System"><img src="../images/planets.jpg" alt="Chart comparing the density and starlight of TRAPPIST-1 planets with Solar System planets" loading="lazy" decoding="async"></button><figcaption>Planets <small>NASA/JPL-Caltech</small></figcaption></figure>
+        <figure><button class="zoom" type="button" popovertarget="pic-rocket" aria-label="Open details about this picture: A rocket launch at night"><img src="../images/rocket-launch.jpg" alt="A rocket lifting off through smoke and flame" loading="lazy" decoding="async"></button><figcaption>Space Missions <small>NASA/Rocket Lab</small></figcaption></figure>
+        <figure><button class="zoom" type="button" popovertarget="pic-spiral" aria-label="Open details about this picture: A spiral galaxy"><img src="../images/spiral-galaxies.jpg" alt="A spiral galaxy glowing with blue and magenta star formation" loading="lazy" decoding="async"></button><figcaption>Galaxies <small>NASA/ESA/Hubble</small></figcaption></figure>
+        <figure><button class="zoom" type="button" popovertarget="pic-bh" aria-label="Open details about this picture: A black hole, in an artist's view"><img src="../images/black-hole.jpg" alt="An artist's view of a black hole, its glowing disk, and a powerful jet" loading="lazy" decoding="async"></button><figcaption>Discoveries <small>NASA/JPL-Caltech</small></figcaption></figure>
+      </div>
+      <p class="wide"><strong>Tip:</strong> note one new fact before you move on. <a class="cta" href="contact.html">Ask a space question</a></p>
+      <nav class="pager" aria-label="Page navigation"><a href="discoveries.html">Back</a><a href="about.html">Next</a></nav>
+    </section>
+  <!-- Picture details (click a picture to open) -->
+<div id="pic-sun" class="pic-info" popover role="dialog" aria-labelledby="pic-sun-t">
+  <div class="pic-head"><h2 id="pic-sun-t">The Sun and the planets</h2><button class="pic-close" type="button" popovertarget="pic-sun" popovertargetaction="hide">Close</button></div>
+  <img src="../images/sunandeight.jpg" alt="The Sun and the eight planets" loading="lazy">
+  <p>An illustration of the Sun with the planets moving around it on their orbits.</p>
+  <ul><li>All eight planets orbit the Sun.</li><li>Mercury is closest to the Sun and Neptune is the farthest.</li><li>This is an illustration, so sizes and distances are not to scale.</li></ul>
+  
+  <p><a class="pic-link" href="solar-system.html">Open the Solar System page</a></p>
+</div>
+<div id="pic-trappist" class="pic-info" popover role="dialog" aria-labelledby="pic-trappist-t">
+  <div class="pic-head"><h2 id="pic-trappist-t">TRAPPIST-1 and our Solar System</h2><button class="pic-close" type="button" popovertarget="pic-trappist" popovertargetaction="hide">Close</button></div>
+  <img src="../images/planets.jpg" alt="Chart comparing the density and starlight of TRAPPIST-1 planets with Solar System planets" loading="lazy">
+  <p>A NASA chart that compares the TRAPPIST-1 planets (b to h) with planets in our Solar System.</p>
+  <ul><li>TRAPPIST-1 is a small star about 40 light-years away with seven Earth-size planets.</li><li>The chart compares how dense each planet is and how much starlight it gets.</li></ul>
+  <p class="credit">Credit: NASA/JPL-Caltech</p>
+  <p><a class="pic-link" href="planets.html">Open the Planets page</a></p>
+</div>
+<div id="pic-rocket" class="pic-info" popover role="dialog" aria-labelledby="pic-rocket-t">
+  <div class="pic-head"><h2 id="pic-rocket-t">A rocket launch at night</h2><button class="pic-close" type="button" popovertarget="pic-rocket" popovertargetaction="hide">Close</button></div>
+  <img src="../images/rocket-launch.jpg" alt="A rocket lifting off through smoke and flame" loading="lazy">
+  <p>A rocket lifts off, its engine flame lighting up the smoke below.</p>
+  <ul><li>Rockets carry spacecraft and satellites above Earth's atmosphere.</li><li>The bright flame and thick smoke come from burning fuel.</li></ul>
+  <p class="credit">Credit: NASA/Rocket Lab</p>
+  <p><a class="pic-link" href="space-missions.html">Open the Space Missions page</a></p>
+</div>
+<div id="pic-spiral" class="pic-info" popover role="dialog" aria-labelledby="pic-spiral-t">
+  <div class="pic-head"><h2 id="pic-spiral-t">A spiral galaxy</h2><button class="pic-close" type="button" popovertarget="pic-spiral" popovertargetaction="hide">Close</button></div>
+  <img src="../images/spiral-galaxies.jpg" alt="A spiral galaxy glowing with blue and magenta star formation" loading="lazy">
+  <p>A spiral galaxy glows with blue and magenta light.</p>
+  <ul><li>Spiral galaxies have curved arms packed with stars, gas and dust.</li><li>The blue and pink glow marks places where new stars are forming.</li></ul>
+  <p class="credit">Credit: NASA/ESA/Hubble</p>
+  <p><a class="pic-link" href="galaxies.html">Open the Galaxies page</a></p>
+</div>
+<div id="pic-bh" class="pic-info" popover role="dialog" aria-labelledby="pic-bh-t">
+  <div class="pic-head"><h2 id="pic-bh-t">A black hole, in an artist's view</h2><button class="pic-close" type="button" popovertarget="pic-bh" popovertargetaction="hide">Close</button></div>
+  <img src="../images/black-hole.jpg" alt="An artist's view of a black hole, its glowing disk, and a powerful jet" loading="lazy">
+  <p>An illustration of a black hole pulling in gas that forms a glowing disk.</p>
+  <ul><li>Some black holes shoot out a powerful jet, shown here as the purple beam.</li><li>Light cannot escape a black hole, so illustrations like this help explain how they work.</li></ul>
+  <p class="credit">Credit: NASA/JPL-Caltech</p>
+  <p><a class="pic-link" href="discoveries.html">Open the Discoveries page</a></p>
+</div>
+  </main>
+  <footer>
+    <p>COSMOS – Beyond the Universe</p>
+    <p>Facts based on <a href="https://science.nasa.gov/solar-system/" target="_blank" rel="noopener">NASA<span class="sr-only"> (opens in a new tab)</span></a>. HUMCOM1 project, University of Baguio.</p>
+  </footer>
+</body>
+</html>
