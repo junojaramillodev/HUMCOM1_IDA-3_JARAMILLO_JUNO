@@ -1,6 +1,6 @@
 # COSMOS: Beyond the Universe
 
-- Name: Juno M. Jaramillo
+- Name: Juño M. Jaramillo
 - Section: IDA - 3
 - Theme: Beginner friendly space exploration
 
