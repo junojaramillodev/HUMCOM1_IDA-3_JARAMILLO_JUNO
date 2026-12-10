@@ -18,6 +18,6 @@ The site collects and stores no data, uses no pressure tactics, and credits its 
 - Facts: NASA Solar System Exploration, https://science.nasa.gov/solar-system/
 - Chart data: NASA Planetary Fact Sheet, https://nssdc.gsfc.nasa.gov/planetary/factsheet/
 - Photos and videos: NASA, ESA, EHT and simpleshow foundation via Wikimedia Commons (credited under each item)
-- Local images: NASA/JPL-Caltech, NASA/ESA/Hubble, NASA/Rocket Lab. Sun and planets illustration: [ADD SOURCE]
+- Local images: NASA/JPL-Caltech, NASA/ESA/Hubble, NASA/Rocket Lab. Sun and planets illustration: NASA/JPL, PIA11800, https://science.nasa.gov/photojournal/our-solar-system-features-eight-planets/
 - Audio: my own script, read by the eSpeak text-to-speech program
 - Fonts: Orbitron and Montserrat, Google Fonts
